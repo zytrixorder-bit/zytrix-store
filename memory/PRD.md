@@ -112,12 +112,18 @@ Create a modern, professional, dark-themed website for a digital education brand
 
 ## Mock Data
 
-### Current Products (1)
+### Current Products (2)
 1. **Support and Resistance** - ₹199 (Originally ₹499)
    - Trading guide for technical analysis
    - Special Offer badge
    - 5 learning points covering S&R concepts
    - Targeted at beginner/intermediate traders
+
+2. **Candlestick Patterns** - ₹199 (Originally ₹499)
+   - Trading guide for candlestick pattern recognition
+   - Special Offer badge
+   - 5 learning points covering pattern analysis
+   - Targeted at traders and beginners
 
 ### Placeholder Information
 - Email: contact@zytrixlearning.com
@@ -226,3 +232,4 @@ Create a modern, professional, dark-themed website for a digital education brand
 - **December 2024:** Purchase page updated with prominent QR upload area, delivery timeline (2-6 hours), and digital product clarification
 - **December 2024:** Real payment QR code integrated and Google Form link updated to live form (https://forms.gle/6G1Ub6R71Pcbr4Yr9)
 - **December 2024:** Store updated with real "Support and Resistance" trading product. Old placeholder products removed. Added pricing display with strike-through (₹499 → ₹199) and "Special Offer" badge
+- **December 2024:** Added second product "Candlestick Patterns" to the store with same pricing structure and offer badge. Both products now live
