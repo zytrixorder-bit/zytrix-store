@@ -120,8 +120,8 @@ Create a modern, professional, dark-themed website for a digital education brand
 ### Placeholder Information
 - Email: contact@zytrixlearning.com
 - Instagram: https://instagram.com/zytrix
-- Google Form: https://forms.google.com/sample-order-form
-- QR Code: Placeholder section for payment QR
+- Google Form: https://forms.gle/6G1Ub6R71Pcbr4Yr9 ✅ (Live)
+- QR Code: Live payment QR code integrated ✅
 
 ## Features Implemented
 
@@ -222,3 +222,4 @@ Create a modern, professional, dark-themed website for a digital education brand
 ## Date Log
 - **December 2024:** Frontend MVP completed with all 7 pages, navigation, dark theme design, and mock data integration
 - **December 2024:** Purchase page updated with prominent QR upload area, delivery timeline (2-6 hours), and digital product clarification
+- **December 2024:** Real payment QR code integrated and Google Form link updated to live form (https://forms.gle/6G1Ub6R71Pcbr4Yr9)
