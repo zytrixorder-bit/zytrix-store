@@ -33,7 +33,19 @@ const ProductDetail = () => {
 
           {/* Product Title */}
           <h1 className="product-detail-title">{product.title}</h1>
-          <div className="product-detail-price">₹{product.price}</div>
+          
+          {/* Pricing with Offer Badge */}
+          <div className="product-detail-price-section">
+            {product.offerBadge && (
+              <span className="product-offer-badge-detail">{product.offerBadge}</span>
+            )}
+            <div className="product-detail-price-container">
+              {product.originalPrice && (
+                <span className="product-detail-price-original">₹{product.originalPrice}</span>
+              )}
+              <span className="product-detail-price">₹{product.price}</span>
+            </div>
+          </div>
 
           {/* About This Resource */}
           <div className="product-detail-block">
