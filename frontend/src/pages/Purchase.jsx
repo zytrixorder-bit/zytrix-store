@@ -38,12 +38,19 @@ const Purchase = () => {
           <div className="purchase-card">
             <h2 className="purchase-heading">Payment QR Code</h2>
             <div className="qr-code-container">
-              <div className="qr-placeholder">
-                <p className="qr-placeholder-text">QR Code Placeholder</p>
-                <p className="qr-placeholder-subtext">Scan to complete payment</p>
+              <div className="qr-upload-area">
+                <p className="qr-upload-text">Upload Your Payment QR Code Here</p>
+                <p className="qr-upload-subtext">Add your QR code image to this section</p>
               </div>
             </div>
             <p className="qr-instruction">Scan the QR code and complete payment of ₹{product.price}</p>
+            <p className="qr-after-payment">After payment, take a screenshot and fill the order form below.</p>
+          </div>
+
+          {/* Delivery Information */}
+          <div className="delivery-info-card">
+            <p className="delivery-time">Digital PDF will be delivered within 2–6 hours on your email.</p>
+            <p className="digital-product-note">This is a digital product. No physical shipping.</p>
           </div>
 
           {/* Steps Section */}
@@ -96,7 +103,7 @@ const Purchase = () => {
                 </div>
                 <div className="step-content">
                   <h3 className="step-title">Step 5</h3>
-                  <p className="step-description">Receive your PDF via email within 6–12 hours</p>
+                  <p className="step-description">Receive your PDF via email within 2–6 hours</p>
                 </div>
               </div>
             </div>
