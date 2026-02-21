@@ -113,12 +113,12 @@ const Purchase = () => {
           {/* Order Form Button */}
           <div className="purchase-cta">
             <a 
-              href="https://forms.google.com/sample-order-form" 
+              href="https://forms.gle/6G1Ub6R71Pcbr4Yr9" 
               target="_blank" 
               rel="noopener noreferrer"
               className="btn-primary btn-large"
             >
-              Fill Order Form
+              Fill Order Form After Payment
               <ExternalLink size={20} />
             </a>
           </div>
