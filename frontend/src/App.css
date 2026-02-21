@@ -1033,8 +1033,20 @@
     font-size: 32px;
   }
 
-  .qr-placeholder {
-    width: 250px;
-    height: 250px;
+  .qr-upload-area {
+    width: 280px;
+    height: 280px;
+  }
+
+  .qr-upload-text {
+    font-size: 18px;
+  }
+
+  .qr-upload-subtext {
+    font-size: 14px;
+  }
+
+  .delivery-info-card {
+    padding: 25px 20px;
   }
 }
