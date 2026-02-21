@@ -457,12 +457,26 @@
   border: 1px solid rgba(255, 255, 255, 0.25);
   transition: all 0.4s ease-in-out;
   overflow: hidden;
+  position: relative;
 }
 
 .product-card:hover {
   background: rgba(255, 255, 255, 0.08);
   border-color: #00FFD1;
   transform: translateY(-4px);
+}
+
+.offer-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #00FFD1;
+  color: #000000;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 0px;
+  z-index: 1;
 }
 
 .product-card-content {
@@ -495,6 +509,21 @@
   justify-content: space-between;
   align-items: center;
   margin-top: 10px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.product-price-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.product-price-original {
+  font-size: 20px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: line-through;
 }
 
 .product-price {
