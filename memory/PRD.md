@@ -144,8 +144,8 @@ Create a modern, professional, dark-themed website for a digital education brand
    - Targeted at traders leveling up technical skills
 
 ### Placeholder Information
-- Email: contact@zytrixlearning.com
-- Instagram: https://instagram.com/zytrix
+- Email: zytrix.order@gmail.com ✅ (Live)
+- Instagram: https://www.instagram.com/tradeandstudy.pdfs ✅ (Live)
 - Google Form: https://forms.gle/6G1Ub6R71Pcbr4Yr9 ✅ (Live)
 - QR Code: Live payment QR code integrated ✅
 
@@ -254,3 +254,4 @@ Create a modern, professional, dark-themed website for a digital education brand
 - **December 2024:** Added third product "ICT + Smart Money Concept Premium" to the store. All 3 trading education products now live with consistent pricing and design
 - **December 2024:** Added fourth product "Breakout or Fakeout" to the store. All 4 trading education products now displaying in 2x2 grid layout
 - **December 2024:** Added fifth product "Master Breaker and Rejection Block" to the store. All 5 trading education products now live with responsive grid layout
+- **December 2024:** Contact page updated with real contact details (zytrix.order@gmail.com, Instagram @tradeandstudy.pdfs). Added reply time message and trust/delivery note. Footer updated with same contact information
