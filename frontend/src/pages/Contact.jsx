@@ -45,8 +45,8 @@ const Contact = () => {
                 <Mail className="contact-icon" size={24} />
                 <div>
                   <h3 className="contact-item-title">Email</h3>
-                  <a href="mailto:contact@zytrixlearning.com" className="contact-link">
-                    contact@zytrixlearning.com
+                  <a href="mailto:zytrix.order@gmail.com" className="contact-link">
+                    zytrix.order@gmail.com
                   </a>
                 </div>
               </div>
@@ -56,14 +56,20 @@ const Contact = () => {
                 <div>
                   <h3 className="contact-item-title">Instagram</h3>
                   <a 
-                    href="https://instagram.com/zytrix" 
+                    href="https://www.instagram.com/tradeandstudy.pdfs?igsh=dGQ4NzdudXc0ZjV3" 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="contact-link"
                   >
-                    @zytrix
+                    @tradeandstudy.pdfs
                   </a>
                 </div>
+              </div>
+
+              <div className="contact-reply-note">
+                <p className="reply-note-text">
+                  We usually reply within 24 hours. Have questions? DM us or email anytime.
+                </p>
               </div>
             </div>
 
@@ -126,6 +132,13 @@ const Contact = () => {
                 </form>
               )}
             </div>
+          </div>
+
+          {/* Trust/Delivery Note */}
+          <div className="contact-trust-note">
+            <p className="trust-note-text">
+              Digital PDFs delivered within 2–6 hours via email. 100% safe and secure.
+            </p>
           </div>
         </div>
       </section>
