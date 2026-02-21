@@ -628,35 +628,67 @@
   margin: 30px 0;
 }
 
-.qr-placeholder {
-  width: 300px;
-  height: 300px;
-  background: rgba(255, 255, 255, 0.1);
-  border: 2px dashed rgba(255, 255, 255, 0.4);
+.qr-upload-area {
+  width: 350px;
+  height: 350px;
+  background: rgba(0, 255, 209, 0.05);
+  border: 3px solid #00FFD1;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 15px;
+  padding: 20px;
 }
 
-.qr-placeholder-text {
-  font-size: 20px;
+.qr-upload-text {
+  font-size: 22px;
   font-weight: 600;
-  color: #FFFFFF;
+  color: #00FFD1;
   margin: 0;
+  text-align: center;
 }
 
-.qr-placeholder-subtext {
+.qr-upload-subtext {
   font-size: 16px;
   color: rgba(255, 255, 255, 0.85);
   margin: 0;
+  text-align: center;
 }
 
 .qr-instruction {
   text-align: center;
   font-size: 18px;
   color: rgba(255, 255, 255, 0.85);
+  margin: 20px 0 0 0;
+}
+
+.qr-after-payment {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 500;
+  color: #FFFFFF;
+  margin: 15px 0 0 0;
+}
+
+.delivery-info-card {
+  background: rgba(0, 255, 209, 0.1);
+  border: 1px solid #00FFD1;
+  padding: 30px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.delivery-time {
+  font-size: 18px;
+  font-weight: 600;
+  color: #00FFD1;
+  margin: 0 0 15px 0;
+}
+
+.digital-product-note {
+  font-size: 16px;
+  color: #FFFFFF;
   margin: 0;
 }
 
