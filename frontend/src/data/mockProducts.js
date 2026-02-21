@@ -52,5 +52,23 @@ export const products = [
     ],
     whoThisIsFor: "Intermediate traders who want advanced techniques for high probability trades.",
     deliveryInfo: "Digital PDF. Delivered within 2–6 hours via email."
+  },
+  {
+    id: 4,
+    title: "Breakout or Fakeout",
+    shortDescription: "Learn how to identify real breakouts versus fakeouts with easy-to-follow charts and examples.",
+    originalPrice: 499,
+    price: 199,
+    offerBadge: "Special Offer",
+    detailedDescription: "Learn how to identify real breakouts versus fakeouts with easy-to-follow charts and examples. Master the art of distinguishing genuine market moves from false signals.",
+    whatYouLearn: [
+      "Spotting true breakouts",
+      "Recognizing fakeouts and traps",
+      "Trend continuation and reversals",
+      "Entry and exit strategies",
+      "Chart examples for practice"
+    ],
+    whoThisIsFor: "Traders who want to avoid common breakout mistakes.",
+    deliveryInfo: "Digital PDF. Delivered within 2–6 hours via email."
   }
 ];
