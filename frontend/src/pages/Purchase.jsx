@@ -38,10 +38,11 @@ const Purchase = () => {
           <div className="purchase-card">
             <h2 className="purchase-heading">Payment QR Code</h2>
             <div className="qr-code-container">
-              <div className="qr-upload-area">
-                <p className="qr-upload-text">Upload Your Payment QR Code Here</p>
-                <p className="qr-upload-subtext">Add your QR code image to this section</p>
-              </div>
+              <img 
+                src="https://customer-assets.emergentagent.com/job_zytrix-resources/artifacts/3t9kv11a_Picsart_26-02-21_22-01-58-379.jpg" 
+                alt="Payment QR Code"
+                className="qr-code-image"
+              />
             </div>
             <p className="qr-instruction">Scan the QR code and complete payment of ₹{product.price}</p>
             <p className="qr-after-payment">After payment, take a screenshot and fill the order form below.</p>
