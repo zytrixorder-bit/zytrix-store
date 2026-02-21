@@ -112,7 +112,7 @@ Create a modern, professional, dark-themed website for a digital education brand
 
 ## Mock Data
 
-### Current Products (2)
+### Current Products (3)
 1. **Support and Resistance** - ₹199 (Originally ₹499)
    - Trading guide for technical analysis
    - Special Offer badge
@@ -124,6 +124,12 @@ Create a modern, professional, dark-themed website for a digital education brand
    - Special Offer badge
    - 5 learning points covering pattern analysis
    - Targeted at traders and beginners
+
+3. **ICT + Smart Money Concept Premium** - ₹199 (Originally ₹499)
+   - Advanced ICT methodology and smart money concepts
+   - Special Offer badge
+   - 5 learning points covering institutional trading techniques
+   - Targeted at intermediate traders
 
 ### Placeholder Information
 - Email: contact@zytrixlearning.com
@@ -233,3 +239,4 @@ Create a modern, professional, dark-themed website for a digital education brand
 - **December 2024:** Real payment QR code integrated and Google Form link updated to live form (https://forms.gle/6G1Ub6R71Pcbr4Yr9)
 - **December 2024:** Store updated with real "Support and Resistance" trading product. Old placeholder products removed. Added pricing display with strike-through (₹499 → ₹199) and "Special Offer" badge
 - **December 2024:** Added second product "Candlestick Patterns" to the store with same pricing structure and offer badge. Both products now live
+- **December 2024:** Added third product "ICT + Smart Money Concept Premium" to the store. All 3 trading education products now live with consistent pricing and design
