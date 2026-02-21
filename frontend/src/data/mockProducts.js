@@ -16,5 +16,23 @@ export const products = [
     ],
     whoThisIsFor: "Traders looking to strengthen technical analysis skills. Perfect for beginners or intermediate learners.",
     deliveryInfo: "Digital PDF. No physical shipping. Delivered within 2–6 hours via email."
+  },
+  {
+    id: 2,
+    title: "Candlestick Patterns",
+    shortDescription: "Learn the most important candlestick patterns used in trading with practical examples and visual charts.",
+    originalPrice: 499,
+    price: 199,
+    offerBadge: "Special Offer",
+    detailedDescription: "Learn the most important candlestick patterns used in trading with practical examples and visual charts. This guide covers all essential patterns you need to master for successful trading.",
+    whatYouLearn: [
+      "Understanding bullish and bearish patterns",
+      "Recognizing reversals and continuations",
+      "Key patterns like Doji, Hammer, Engulfing, and Shooting Star",
+      "How to use patterns for entries and exits",
+      "Practical chart examples"
+    ],
+    whoThisIsFor: "Traders and beginners who want to read candlestick patterns like a pro.",
+    deliveryInfo: "Digital PDF. No physical shipping. Delivered within 2–6 hours via email."
   }
 ];
