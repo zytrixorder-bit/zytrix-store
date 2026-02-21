@@ -70,5 +70,23 @@ export const products = [
     ],
     whoThisIsFor: "Traders who want to avoid common breakout mistakes.",
     deliveryInfo: "Digital PDF. Delivered within 2–6 hours via email."
+  },
+  {
+    id: 5,
+    title: "Master Breaker and Rejection Block",
+    shortDescription: "Master key trading blocks like breaker blocks and rejection zones with detailed chart examples.",
+    originalPrice: 499,
+    price: 199,
+    offerBadge: "Special Offer",
+    detailedDescription: "Master key trading blocks like breaker blocks and rejection zones with detailed chart examples. Learn advanced block identification techniques for better trade entries.",
+    whatYouLearn: [
+      "Understanding breaker blocks",
+      "Recognizing rejection zones",
+      "Entry and exit strategies",
+      "Combining with support/resistance",
+      "Practical chart illustrations"
+    ],
+    whoThisIsFor: "Traders who want to level up technical trading skills.",
+    deliveryInfo: "Digital PDF. Delivered within 2–6 hours via email."
   }
 ];
