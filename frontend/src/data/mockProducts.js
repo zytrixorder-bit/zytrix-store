@@ -34,5 +34,23 @@ export const products = [
     ],
     whoThisIsFor: "Traders and beginners who want to read candlestick patterns like a pro.",
     deliveryInfo: "Digital PDF. No physical shipping. Delivered within 2–6 hours via email."
+  },
+  {
+    id: 3,
+    title: "ICT + Smart Money Concept Premium",
+    shortDescription: "Deep dive into the ICT methodology and smart money concepts with clear illustrations for better trading decisions.",
+    originalPrice: 499,
+    price: 199,
+    offerBadge: "Special Offer",
+    detailedDescription: "Deep dive into the ICT methodology and smart money concepts with clear illustrations for better trading decisions. This premium guide reveals advanced techniques used by institutional traders.",
+    whatYouLearn: [
+      "Basics of ICT methodology",
+      "Smart money market structure",
+      "Liquidity pools and order blocks",
+      "Trading with market inefficiencies",
+      "Practical chart examples"
+    ],
+    whoThisIsFor: "Intermediate traders who want advanced techniques for high probability trades.",
+    deliveryInfo: "Digital PDF. Delivered within 2–6 hours via email."
   }
 ];
