@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle, BookOpen, CreditCard, Send, Mail } from 'lucide-react';
+import { ArrowRight, CheckCircle, Star } from 'lucide-react';
 
 const Home = () => {
   const features = [
@@ -89,6 +89,62 @@ const Home = () => {
             View Store
             <ArrowRight size={20} />
           </Link>
+        </div>
+      </section>
+
+      {/* Customer Reviews Section */}
+      <section className="reviews-section">
+        <div className="section-content">
+          <h2 className="section-title">Customer Reviews</h2>
+          
+          <div className="reviews-rating">
+            <p className="rating-text">Rated 4.9</p>
+            <div className="rating-stars">
+              <Star size={24} fill="#00FFD1" color="#00FFD1" />
+              <Star size={24} fill="#00FFD1" color="#00FFD1" />
+              <Star size={24} fill="#00FFD1" color="#00FFD1" />
+              <Star size={24} fill="#00FFD1" color="#00FFD1" />
+              <Star size={24} fill="rgba(0, 255, 209, 0.5)" color="#00FFD1" />
+            </div>
+            <p className="rating-subtitle">by our customers</p>
+          </div>
+
+          <div className="reviews-grid">
+            <div className="review-card">
+              <p className="review-text">"Excellent PDF, very helpful!"</p>
+              <p className="review-author">— A. S.</p>
+            </div>
+
+            <div className="review-card">
+              <p className="review-text">"Easy to understand and apply. Highly recommend."</p>
+              <p className="review-author">— R. K.</p>
+            </div>
+
+            <div className="review-card">
+              <p className="review-text">"Clear explanations with charts. Worth the price!"</p>
+              <p className="review-author">— M. P.</p>
+            </div>
+
+            <div className="review-card">
+              <p className="review-text">"Fast delivery and professional content."</p>
+              <p className="review-author">— S. T.</p>
+            </div>
+
+            <div className="review-card">
+              <p className="review-text">"Really improved my trading skills."</p>
+              <p className="review-author">— L. V.</p>
+            </div>
+
+            <div className="review-card">
+              <p className="review-text">"Perfect for beginners and intermediates."</p>
+              <p className="review-author">— K. J.</p>
+            </div>
+
+            <div className="review-card">
+              <p className="review-text">"Great visual examples, learning made easy."</p>
+              <p className="review-author">— P. R.</p>
+            </div>
+          </div>
         </div>
       </section>
     </div>
