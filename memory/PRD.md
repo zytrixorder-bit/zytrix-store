@@ -112,10 +112,12 @@ Create a modern, professional, dark-themed website for a digital education brand
 
 ## Mock Data
 
-### Sample Products (3)
-1. **Complete Python Programming Guide** - ₹499
-2. **Web Development Fundamentals** - ₹599
-3. **Data Structures & Algorithms Essentials** - ₹699
+### Current Products (1)
+1. **Support and Resistance** - ₹199 (Originally ₹499)
+   - Trading guide for technical analysis
+   - Special Offer badge
+   - 5 learning points covering S&R concepts
+   - Targeted at beginner/intermediate traders
 
 ### Placeholder Information
 - Email: contact@zytrixlearning.com
@@ -223,3 +225,4 @@ Create a modern, professional, dark-themed website for a digital education brand
 - **December 2024:** Frontend MVP completed with all 7 pages, navigation, dark theme design, and mock data integration
 - **December 2024:** Purchase page updated with prominent QR upload area, delivery timeline (2-6 hours), and digital product clarification
 - **December 2024:** Real payment QR code integrated and Google Form link updated to live form (https://forms.gle/6G1Ub6R71Pcbr4Yr9)
+- **December 2024:** Store updated with real "Support and Resistance" trading product. Old placeholder products removed. Added pricing display with strike-through (₹499 → ₹199) and "Special Offer" badge
