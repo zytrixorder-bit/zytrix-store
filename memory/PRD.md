@@ -53,7 +53,11 @@ Create a modern, professional, dark-themed website for a digital education brand
 - "Buy Now" CTA button
 
 ### 4. Purchase Page
-- QR code placeholder for payment
+- QR code upload area (clearly visible with cyan-green border)
+- Payment amount displayed
+- Clear instruction: "After payment, take a screenshot and fill the order form below"
+- Delivery information card: "Digital PDF will be delivered within 2–6 hours on your email"
+- Digital product clarification: "This is a digital product. No physical shipping"
 - 5-step purchase instructions
 - "Fill Order Form" button (opens Google Form)
 - Important note about email accuracy
@@ -217,3 +221,4 @@ Create a modern, professional, dark-themed website for a digital education brand
 
 ## Date Log
 - **December 2024:** Frontend MVP completed with all 7 pages, navigation, dark theme design, and mock data integration
+- **December 2024:** Purchase page updated with prominent QR upload area, delivery timeline (2-6 hours), and digital product clarification
