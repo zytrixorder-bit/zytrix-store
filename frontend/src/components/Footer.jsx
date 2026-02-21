@@ -26,7 +26,7 @@ const Footer = () => {
           <h4 className="footer-heading">Connect</h4>
           <div className="footer-social">
             <a 
-              href="https://instagram.com/zytrix" 
+              href="https://www.instagram.com/tradeandstudy.pdfs?igsh=dGQ4NzdudXc0ZjV3" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="footer-social-link"
@@ -36,12 +36,12 @@ const Footer = () => {
               <span>Instagram</span>
             </a>
             <a 
-              href="mailto:contact@zytrixlearning.com" 
+              href="mailto:zytrix.order@gmail.com" 
               className="footer-social-link"
               aria-label="Email"
             >
               <Mail size={20} />
-              <span>contact@zytrixlearning.com</span>
+              <span>zytrix.order@gmail.com</span>
             </a>
           </div>
         </div>
